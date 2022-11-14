@@ -1,2 +1,2 @@
 简介
-I slack work
+[I slack work](islack.work)
