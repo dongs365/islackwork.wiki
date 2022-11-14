@@ -7,8 +7,8 @@
 #### 繁体中文
 `src/locale/zhHant.ts`
 
-关于超链接
+### 关于超链接
 `src/containers/tabs/aboutTab.tsx`
 
-关于版本
+### 关于版本
 `package.json`
