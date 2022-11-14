@@ -1,10 +1,11 @@
 
 ## 文件说明
-### 英文
+### 文字修改
+#### 英文
 `src/locale/enUS.ts`
-### 简体
+#### 简体
 `src/locale/zhHans.ts`
-### 繁体
+#### 繁体
 `src/locale/zhHant.ts`
 
 ### 关于超链接
